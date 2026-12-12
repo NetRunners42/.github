@@ -12,7 +12,7 @@ Organización de estudiantes de 42 para practicar **redes y ciberseguridad**: ej
 
 ## Repositorios
 
-- [Prueba_concepto_ContainerLab](https://github.com/NetRunners42/Prueba_concepto_ContainerLab): 19 laboratorios de redes con Containerlab, con CLI `./netlab` y VM Vagrant o Codespaces.
+- [Ejercicios_practica_ContainerLab](https://github.com/NetRunners42/Ejercicios_practica_ContainerLab): 19 laboratorios de redes con Containerlab, con CLI `./netlab` y VM Vagrant o Codespaces.
 
 ## Cómo trabajamos
 
